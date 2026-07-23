@@ -1,16 +1,16 @@
 # Price Alert Bot
 
-Telegram бот для отслеживания цен BTC, ETH, SOL с алертами при изменении цены.
+A Telegram bot that tracks BTC, ETH and SOL prices and alerts on price moves.
 
-## Функции
-- Мониторинг цен каждые 5 минут
-- Алерт при изменении цены на 2%+
-- Команды: /price, /status
+## Features
+- Price monitoring every 5 minutes
+- Alert on a 2%+ price move
+- Commands: `/price`, `/status`
 
-## Стек
-Python, python-telegram-bot, CoinGecko API
+## Stack
+Python · python-telegram-bot · CoinGecko API
 
-## Запуск
-1. Создай .env файл с BOT_TOKEN и CHAT_ID
-2. pip install -r requirements.txt
-3. python bot.py
+## Run
+1. Create a `.env` file with `BOT_TOKEN` and `CHAT_ID`
+2. `pip install -r requirements.txt`
+3. `python bot.py`
